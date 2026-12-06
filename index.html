@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Official support for Toll Tracker Pro. Learn to log tolls, import E-ZPass statements, track reimbursements, and back up your records.">
+  <title>Toll Tracker Pro Support</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">Toll Tracker Pro</a>
+      <nav aria-label="Main navigation">
+        <a href="#backup">Backups</a>
+        <a href="#faq">FAQ</a>
+        <a href="privacy.html">Privacy policy</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div>
+          <p class="eyebrow">Official app support</p>
+          <h1>Track your tolls. Simplify your reimbursements.</h1>
+          <p class="intro">Toll Tracker Pro helps professional drivers and independent transport operators keep tolls, delivery records, and reimbursement balances together.</p>
+          <a class="button" href="#help">Get help</a>
+        </div>
+        <aside class="quick-links">
+          <h2>Find help with</h2>
+          <a href="#workflow">Logging and matching tolls</a>
+          <a href="#reimbursements">Reimbursements and reminders</a>
+          <a href="#backup">Backing up and restoring records</a>
+        </aside>
+      </div>
+    </section>
+    <div class="wrap content">
+      <section id="workflow" aria-labelledby="workflow-title">
+        <h2 id="workflow-title">Log and match tolls</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Deliveries and BOL numbers</h3>
+            <p>Create a delivery with its bill of lading (BOL) number, then select that delivery when logging its tolls.</p>
+          </article>
+          <article class="card">
+            <h3>Toll plazas and turnpikes</h3>
+            <p>Record a toll plaza or log a turnpike entry and exit. You can enter a location manually or use the app’s location lookup.</p>
+          </article>
+          <article class="card">
+            <h3>Transponders and vehicle nicknames</h3>
+            <p>Save multiple E-ZPass transponders in Settings. Give each one a vehicle nickname and choose a default for logging.</p>
+          </article>
+          <article class="card">
+            <h3>E-ZPass statement matching</h3>
+            <p>In the <strong>EZPass</strong> tab, select the relevant transponders and import a supported PDF statement. Review the suggested matches against your logged tolls.</p>
+          </article>
+        </div>
+      </section>
+      <section id="reimbursements" aria-labelledby="reimbursement-title">
+        <h2 id="reimbursement-title">Manage reimbursements</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Submissions and payments</h3>
+            <p>Track submitted tolls, record partial payments, and review outstanding balances in <strong>Reconcile</strong>.</p>
+          </article>
+          <article class="card">
+            <h3>PDF reports</h3>
+            <p>From the statement match details, use <strong>Generate PDF Report</strong> to create a report of matched tolls for reimbursement. Review the report before sharing.</p>
+          </article>
+          <article class="card">
+            <h3>Reimbursement reminders</h3>
+            <p>Turn on <strong>Reimbursement Reminders</strong> in the app’s Settings and allow notifications in iOS. The app schedules a local reminder for a BOL with an outstanding balance seven days after submission.</p>
+          </article>
+        </div>
+      </section>
+      <section id="backup" aria-labelledby="backup-title">
+        <h2 id="backup-title">Back up and restore your records</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Save a backup</h3>
+            <ol>
+              <li>Open <strong>Settings</strong> and find <strong>Backup</strong>.</li>
+              <li>Tap <strong>Create Backup</strong>, then <strong>Save Backup</strong>.</li>
+              <li>Choose where to save the JSON file in Files.</li>
+            </ol>
+          </article>
+          <article class="card">
+            <h3>Restore a backup</h3>
+            <ol>
+              <li>Save a copy of your current records first.</li>
+              <li>Under <strong>Settings</strong> → <strong>Backup</strong>, tap <strong>Import Backup</strong> and select the JSON file.</li>
+              <li>Confirm <strong>Restore Backup</strong>. Restoring replaces current records if the backup passes validation. A backup that would change protected reimbursement history may be blocked.</li>
+            </ol>
+          </article>
+        </div>
+        <p class="note">Keep backups private. They can include transponder numbers, BOL numbers, and payment history.</p>
+      </section>
+      <section id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details>
+          <summary>Which E-ZPass statement format should I use?</summary>
+          <p>Use a supported E-ZPass PDF statement. If the file picker lists Excel files, choose the PDF version of your statement.</p>
+        </details>
+        <details>
+          <summary>Why didn’t a statement transaction match?</summary>
+          <p>Check that you selected the transponder used for the trip and that the toll was logged for the correct date and time. Review the suggested matches before using them in a report.</p>
+        </details>
+        <details>
+          <summary>How do I move my records to a new device?</summary>
+          <p>Save a backup to a Files location you can access on both devices, then import it on the new device. Toll Tracker Pro uses manual backup and restore for transfers.</p>
+        </details>
+        <details>
+          <summary>Can I log tolls without granting location access?</summary>
+          <p>Yes. Enter the toll location manually. You can change location permission in iOS Settings.</p>
+        </details>
+        <details>
+          <summary>Why can’t I delete a toll?</summary>
+          <p>Tolls with reimbursement history are protected. Eligible tolls can be deleted from their edit screen.</p>
+        </details>
+      </section>
+      <section id="help" class="contact" aria-labelledby="help-title">
+        <h2 id="help-title">Contact support</h2>
+        <p>Include your app version, iOS version, and the steps that led to the issue. Leave out statements, backups, full transponder numbers, and customer details.</p>
+        <a href="mailto:ronnie.thayer@gmail.com">ronnie.thayer@gmail.com</a>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Toll Tracker Pro is an independent app.</p>
+      <a href="privacy.html">Privacy policy</a>
+    </div>
+  </footer>
+</body>
+</html>
